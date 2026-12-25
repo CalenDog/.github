@@ -22,4 +22,4 @@ Sito vetrina in Astro pubblicato su Firebase Hosting: **[calendog-showcase.web.a
 - **Sito web:** https://calendog-showcase.web.app
 - **Privacy:** https://calendog-a4a33.firebaseapp.com/privacy
 - **Elimina account:** https://calendog-a4a33.firebaseapp.com/delete-account
-- **Contatti:** salvatorerivieccio@duck.com
+- **Contatti:** calendog@duck.com
