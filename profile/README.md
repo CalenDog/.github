@@ -2,8 +2,6 @@
   <img src="https://raw.githubusercontent.com/CalenDog/.github/main/profile/assets/banner.png" alt="CalenDog — Il benessere del tuo animale, prenotato in pochi tap." width="100%" />
 </div>
 
-<h3 align="center">Il benessere del tuo animale, prenotato in pochi tap.</h3>
-
 <p align="center">
   CalenDog mette in contatto proprietari e specialisti del benessere animale:<br />
   prenotazioni, profili degli animali, promemoria e pacchetti di lezioni in un’unica app.
